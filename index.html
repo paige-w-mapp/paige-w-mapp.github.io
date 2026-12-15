@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://paige-w-mapp.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zero to Routine, Paige Williams: a notebook page beside a taped photo of Paige">
+<meta property="og:image:alt" content="Zero to Routine, Paige Williams: a notebook page beside a taped drawing of Paige">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Zero to Routine">
 <meta name="twitter:image" content="https://paige-w-mapp.github.io/img/og.png">
@@ -100,7 +100,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .index-card li::after{content:"";position:absolute;left:6px;top:.5em;width:5px;height:9px;border:solid var(--green);border-width:0 2.5px 2.5px 0;transform:rotate(40deg)}
 
 /* how I lead: compact figure plus disclosure */
-.lead-fig{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.onepager{margin:26px 0 6px;display:grid;gap:12px}
+.onepager .shot{transform:rotate(-.6deg)}
+.onepager .shot a{display:block}
+.onepager figcaption{font-family:var(--hand);font-size:21px;color:var(--pink-ink);line-height:1.15}
+.onepager figcaption a{color:var(--pink-ink)}
+.lead-fig{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media (max-width:700px){.lead-fig{grid-template-columns:1fr}}
 .sys{background:var(--card);border:1px solid var(--edge);border-radius:8px;padding:20px 18px 16px;position:relative;min-width:0;box-shadow:5px 5px 0 var(--green-soft)}
 .sys:nth-child(2){box-shadow:5px 5px 0 var(--pink-soft)}
@@ -254,7 +259,7 @@ footer{padding-block:30px 44px;font-size:14px;color:var(--muted)}
     </div>
     <div class="polaroid"><span class="tape"></span>
       <div class="arrow-note">that's me<svg viewBox="0 0 70 40" aria-hidden="true"><path d="M4 8 C 28 4, 48 14, 64 30" fill="none" stroke="#E8558E" stroke-width="3" stroke-linecap="round"/><path d="M52 30 L 64 30 L 60 18" fill="none" stroke="#E8558E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="ph"><img src="img/paige.webp" alt="Paige Williams, smiling, in a camel blazer in front of a bookshelf" width="640" height="800"></div>
+      <div class="ph"><img src="img/paige-drawn.svg" alt="A hand drawn illustration of Paige Williams in the colors of this page" width="640" height="800"></div>
       <div class="cap">Chicago, 2026</div></div>
     <div class="sticky">The hard parts stay in. That is the point.</div>
   </div>
@@ -291,8 +296,15 @@ footer{padding-block:30px 44px;font-size:14px;color:var(--muted)}
   <div class="wrap">
     <span class="pg">p. 2</span>
     <h2>How I lead people through a change</h2>
-    <p class="lede">AI adoption is a change problem before it is a technology problem, so this comes first. These three systems are how I bring an operation and its people from where they are to a new way of working. I built them running recruiting at an industrial distributor and people operations at a nonprofit, years before generative AI, and wrote them down for a hiring manager in 2026 with a cake on every step, because a good process should make sense anywhere.</p>
+    <p class="lede">AI adoption is a change problem before it is a technology problem, so this comes first. These three systems are how I bring an operation and its people from where they are to a new way of working. I built them running recruiting at an industrial distributor and people operations at a nonprofit, years before generative AI, and wrote them down on one page for a hiring manager in 2026, with a cake on every step, because a good process should make sense anywhere.</p>
 
+
+    <figure class="onepager">
+      <div class="shot"><span class="tape"></span>
+        <a href="img/how-i-work.png" target="_blank" rel="noopener" title="Open full size"><img src="img/how-i-work.webp" alt="Paige's one page How I Work method: three illustrated flows, the Entry Sequence, the Rollout Loop and Designed Participation, each step explained with a baking analogy, a cake timeline across the bottom, four results and five principles" width="1600" height="1236" loading="lazy"></a>
+      </div>
+      <figcaption>The actual page, as I handed it over. <a href="img/how-i-work.png" target="_blank" rel="noopener">Open it full size</a> or <a href="Paige_Williams_How_I_Work.pdf" download>download the PDF</a>. The summary cards below are the same three systems, for anyone who would rather read than squint.</figcaption>
+    </figure>
     <div class="lead-fig">
       <div class="sys">
         <div class="when">first ninety days</div>

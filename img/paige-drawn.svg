@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-label="A flat, hand drawn illustration of Paige Williams in the page's colors">
+  <defs>
+    <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="rule" width="640" height="34" patternUnits="userSpaceOnUse">
+      <rect width="640" height="34" fill="#FFF3F7"/>
+      <rect y="33" width="640" height="1" fill="#f3c9d9"/>
+    </pattern>
+  </defs>
+
+  <!-- paper -->
+  <rect width="640" height="800" fill="url(#rule)"/>
+  <!-- pink margin line -->
+  <rect x="58" y="0" width="2" height="800" fill="#E8558E" opacity=".8"/>
+
+  <g filter="url(#wob)">
+    <!-- hair back mass -->
+    <path d="M320 128 C 230 128, 190 210, 196 300 C 190 400, 150 470, 120 560 C 95 630, 100 700, 125 720 C 150 735, 175 715, 180 690 C 175 730, 215 745, 240 720 C 262 700, 258 660, 250 620 L 320 600 L 390 620 C 382 660, 378 700, 400 720 C 425 745, 465 730, 460 690 C 465 715, 490 735, 515 720 C 540 700, 545 630, 520 560 C 490 470, 450 400, 444 300 C 450 210, 410 128, 320 128 Z" fill="#1F2A26"/>
+    <!-- blazer -->
+    <path d="M60 800 L 60 640 C 100 580, 180 560, 230 545 L 300 690 L 320 800 Z" fill="#C9A27E"/>
+    <path d="M580 800 L 580 640 C 540 580, 460 560, 410 545 L 340 690 L 320 800 Z" fill="#C9A27E"/>
+    <path d="M230 545 L 262 560 L 300 800 L 250 800 Z" fill="#B88D66"/>
+    <path d="M410 545 L 378 560 L 340 800 L 390 800 Z" fill="#B88D66"/>
+    <!-- turtleneck -->
+    <path d="M262 560 C 280 530, 360 530, 378 560 L 405 800 L 235 800 Z" fill="#F4ECD8"/>
+    <path d="M272 520 L 368 520 L 376 562 C 350 545, 290 545, 264 562 Z" fill="#E9DFC6"/>
+    <!-- neck -->
+    <path d="M280 440 L 360 440 L 372 528 C 345 548, 295 548, 268 528 Z" fill="#E8558E"/>
+    <path d="M280 440 L 360 440 L 362 480 C 340 500, 300 500, 278 480 Z" fill="#C93F78"/>
+
+    <!-- face -->
+    <path d="M222 290 C 215 200, 280 150, 320 150 C 360 150, 425 200, 418 290 C 418 380, 380 460, 320 468 C 260 460, 222 380, 222 290 Z" fill="#E8558E"/>
+    <!-- cheek warmth -->
+    <ellipse cx="258" cy="340" rx="22" ry="12" fill="#F2C14E" opacity=".55"/>
+    <ellipse cx="382" cy="340" rx="22" ry="12" fill="#F2C14E" opacity=".55"/>
+
+    <!-- smiling eyes -->
+    <path d="M258 306 C 270 292, 290 292, 302 306" fill="none" stroke="#1F2A26" stroke-width="5" stroke-linecap="round"/>
+    <path d="M338 306 C 350 292, 370 292, 382 306" fill="none" stroke="#1F2A26" stroke-width="5" stroke-linecap="round"/>
+    <!-- lashes -->
+    <path d="M256 304 L 250 298 M304 304 L 310 298 M336 304 L 330 298 M384 304 L 390 298" stroke="#1F2A26" stroke-width="3" stroke-linecap="round"/>
+    <!-- nose -->
+    <path d="M312 350 C 306 364, 310 372, 320 374 C 330 372, 334 364, 328 350" fill="none" stroke="#8F2454" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="331" cy="372" r="2.5" fill="#F2C14E"/>
+    <!-- mouth -->
+    <path d="M286 406 C 306 428, 334 428, 354 406" fill="none" stroke="#1F2A26" stroke-width="5" stroke-linecap="round"/>
+    <path d="M292 406 C 310 400, 330 400, 348 406" fill="#1F2A26" opacity=".5"/>
+
+    <!-- bangs -->
+    <path d="M206 300 C 200 190, 258 126, 320 126 C 382 126, 440 190, 434 300 C 428 292, 420 280, 410 276 C 396 262, 376 258, 360 270 C 346 256, 326 254, 312 270 C 298 256, 276 258, 264 274 C 250 266, 232 272, 224 288 C 216 290, 210 294, 206 300 Z" fill="#1F2A26"/>
+    <path d="M232 268 C 250 236, 290 222, 320 224 C 352 222, 392 238, 408 270" fill="none" stroke="#3A4A44" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <!-- hair in front, lying over the shoulders -->
+    <path d="M206 290 C 192 370, 186 450, 166 530 C 146 600, 146 660, 171 700 C 196 730, 236 720, 246 680 C 256 620, 248 540, 248 470 C 240 420, 232 350, 230 300 Z" fill="#1F2A26"/>
+    <path d="M434 290 C 448 370, 454 450, 474 530 C 494 600, 494 660, 469 700 C 444 730, 404 720, 394 680 C 384 620, 392 540, 392 470 C 400 420, 408 350, 410 300 Z" fill="#1F2A26"/>
+    <!-- wave texture -->
+    <g fill="none" stroke="#3A4A44" stroke-width="4" stroke-linecap="round">
+      <path d="M212 420 C 196 480, 204 540, 184 600 C 170 640, 178 680, 200 700"/>
+      <path d="M428 420 C 444 480, 436 540, 456 600 C 470 640, 462 680, 440 700"/>
+      <path d="M160 520 C 140 570, 150 620, 132 670"/>
+      <path d="M480 520 C 500 570, 490 620, 508 670"/>
+      <path d="M232 540 C 222 590, 236 640, 226 690"/>
+      <path d="M408 540 C 418 590, 404 640, 414 690"/>
+    </g>
+    <g fill="none" stroke="#E8558E" stroke-width="3" stroke-linecap="round" opacity=".8">
+      <path d="M196 330 C 190 380, 194 420, 186 460"/>
+      <path d="M444 330 C 450 380, 446 420, 454 460"/>
+    </g>
+    <!-- blazer lapel lines, hand ink -->
+    <path d="M230 545 C 250 640, 270 720, 300 800" fill="none" stroke="#8F6A48" stroke-width="2.5"/>
+    <path d="M410 545 C 390 640, 370 720, 340 800" fill="none" stroke="#8F6A48" stroke-width="2.5"/>
+  </g>
+
+  <!-- handwritten corner mark -->
+  <text x="596" y="776" text-anchor="end" font-family="Caveat, 'Segoe Print', cursive" font-size="34" fill="#B9306A" transform="rotate(-4 596 776)">p.</text>
+</svg>
